@@ -1,0 +1,83 @@
+<html>
+  <head>
+    <title>jQuery</title>
+
+    <style>
+      body {
+        text-align: center;
+        font-family: Arial;
+        margin-top: 50px;
+      }
+
+      #box {
+        width: 550px;
+        height: 250px;
+        background-color: skyblue;
+        margin: 20px auto;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      button {
+        padding: 10px 20px;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 5px;
+      }
+      #text {
+        color: red;
+        font-weight: bolder;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="box">
+      <h3>Hello World!</h3>
+      <p id="text">Hello!!</p>
+    </div>
+
+    <!-- <button id="fadein">Fade In</button>
+    <button id="fadeout">Fade Out</button> -->
+    <button id="fadetoggle">Fade</button>
+    <button id="up">Slide Up</button>
+    <button id="down">Slide Down</button>
+    <button id="btn">Append</button>
+    <button id="btn1">prepend</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        // $("#fadein").click(function () {
+        //   $("#box").fadeIn();
+        // });
+
+        // $("#fadeout").click(function () {
+        //   $("#box").fadeOut();
+        // });
+
+        $("#fadetoggle").click(function () {
+          $("#box").fadeToggle(1000);
+        });
+
+        $("#up").click(function () {
+          $("#box").slideUp(1000);
+        });
+
+        $("#down").click(function () {
+          $("#box").slideDown(1000);
+        });
+        $("#btn").click(function () {
+          $("#text").append(" Welcome to Grras!");
+        });
+        $("#btn1").click(function () {
+          $("#text").prepend(" Good Morning!");
+        });
+      });
+    </script>
+  </body>
+</html>

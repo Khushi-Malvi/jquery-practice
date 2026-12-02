@@ -1,0 +1,55 @@
+<html>
+  <head>
+    <title>Fade toggle</title>
+
+    <style>
+      body {
+        text-align: center;
+        font-family: Arial;
+        margin-top: 50px;
+      }
+
+      #box {
+        width: 550px;
+        height: 250px;
+        background-color: skyblue;
+        margin: 20px auto;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      button {
+        padding: 10px 20px;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 5px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="box">
+      <h3>Hello World!</h3>
+    </div>
+
+    <button id="fadein">Fade In</button>
+    <button id="fadeout">Fade Out</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        $("#fadein").click(function () {
+          $("#box").fadeIn();
+        });
+
+        $("#fadeout").click(function () {
+          $("#box").fadeOut();
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>jQuery Example</title>
+  </head>
+  <body>
+    <p>Hello Students!</p>
+
+    <button id="btn">Hide Text</button>
+    <button id="btn2">show text</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        $("#btn").click(function () {
+          $("p").hide();
+        });
+        $("#btn2").click(function () {
+          $("p").show();
+        });
+      });
+    </script>
+  </body>
+</html>
